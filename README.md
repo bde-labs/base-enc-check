@@ -81,3 +81,5 @@ The decoder is written by hand. It never calls a library decoder, so its verdict
 ## Contributing
 
 Issues, new fixtures and pull requests are welcome, especially reports of how other decoders treat non-zero pad bits. Please keep fixtures to the RFC 4648 test vectors or made-up strings, never a real token, key or secret. Run `bash check` before you open a pull request. It needs only Python 3.9 or newer.
+
+Report bugs or request checks at https://github.com/bde-labs/base-enc-check/issues. Ask questions and share fixtures at https://github.com/bde-labs/base-enc-check/discussions.

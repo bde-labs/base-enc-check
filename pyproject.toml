@@ -17,6 +17,7 @@ base-enc-check = "base_enc_check.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/bde-labs/base-enc-check"
+Repository = "https://github.com/bde-labs/base-enc-check"
 Issues = "https://github.com/bde-labs/base-enc-check/issues"
 
 [tool.setuptools]
