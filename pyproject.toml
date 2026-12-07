@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "base-enc-check"
+version = "0.1.0"
+description = "Strict RFC 4648 checker for base64, base64url, base32, base32hex and hex strings: alphabet, padding and pad bits."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["base64", "base64url", "base32", "base16", "rfc4648", "canonical-encoding", "validator", "cli"]
+
+[project.scripts]
+base-enc-check = "base_enc_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/base-enc-check"
+Issues = "https://github.com/bde-labs/base-enc-check/issues"
+
+[tool.setuptools]
+packages = ["base_enc_check"]
